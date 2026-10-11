@@ -11,6 +11,6 @@
 - The tools keep changing. The fundamentals don't.
 ```
 <!-- Restore inside the diff block once the first project is public:
-+ Building in public: a legacy-PHP strangler migration, a freight platform for South African conditions,
-+ and an engineering-governance toolkit for the AI era. Pinned below as they land.
++ Building in public: the three applied designs from my system design katas —
++ payment processing, order fulfilment and a lakehouse platform. Pinned below as they land.
 -->
