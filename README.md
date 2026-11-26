@@ -3,7 +3,7 @@
 
 ```diff
 @@ Solutions Architect · South Africa @@
-@@ Data platforms, integrations and reliability for logistics, supply chain and fintech @@
+@@ Data platforms, integrations and reliability for logistics, supply chain @@
 
 > Designs and builds the APIs, integrations and infrastructure that make distributed systems work reliably;
 > Writes the decision down — ADRs, runbooks, post-mortems — so the reasoning outlives the session.
